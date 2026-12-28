@@ -3,11 +3,11 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/banner-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Nima Mahdizadeh, full-stack software engineer. Lead engineer at io98. Isfahan, Iran, open to remote.">
+  <img src="assets/banner-light.svg" width="100%" alt="Nima Mahdizadeh, full-stack software engineer. Working at io98. Isfahan, Iran, open to remote.">
 </picture>
 </p>
 
-I design, build and run production platforms end to end: the interface in Next.js and React, the backend in Python, Node.js or PHP, and the AI features that connect them. I have 4+ years of experience, and I lead an eight-person engineering team at [io98](https://io98.ir).
+I design, build and run production platforms end to end: the interface in Next.js and React, the backend in Python, Node.js or PHP, and the AI features that connect them. I have 4+ years of experience, and I work as a software engineer at [io98](https://io98.ir).
 
 [Email](mailto:nimamahdizade57@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nima-mahdizadeh-524489257) · [Telegram](https://t.me/Nima048)
 
