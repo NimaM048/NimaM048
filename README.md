@@ -1,9 +1,9 @@
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/banner-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Nima Mahdizadeh, full-stack software engineer. Working at io98. Isfahan, Iran, open to remote.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Nima Mahdizadeh, full-stack software engineer. Working at io98. Isfahan, Iran, open to remote.">
 </picture>
 </p>
 
